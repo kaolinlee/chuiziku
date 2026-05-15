@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kaolin Image to PPT"
+  short_description: "Recreate reference images as editable PowerPoint slides."
+  default_prompt: "请根据我提供的参考图片或截图，复刻成一份可编辑的 PPTX，并尽量做到视觉高度一致。"
